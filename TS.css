@@ -1,0 +1,137 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f8ff; 
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    width: 90%;
+    max-width: 800px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden; 
+}
+
+header {
+    background-color: #1e90ff; 
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    margin: 0;
+    font-size: 2rem;
+}
+
+.task-input {
+    display: flex;
+    padding: 20px;
+    gap: 10px;
+    background-color: #f8f8f8;
+}
+
+.task-input input[type="text"],
+.task-input select,
+.task-input input[type="date"],
+.task-input button {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+    flex: 1; 
+}
+
+.task-input button {
+    background-color: #4caf50; 
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.task-input button:hover {
+    background-color: #367c39;
+}
+
+.task-list ul {
+   list-style: circle;
+    padding:5%;
+    margin: 0;
+}
+
+.task-list li {
+    padding: 20px;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.task-list li:last-child {
+    border-bottom: none;
+}
+
+.task-list li .task-info {
+    flex: 1;
+}
+
+.task-list li .task-info span {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.task-list li .task-actions button {
+    background-color: #4caf50; 
+    color: #fff;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.task-list li .task-actions button:hover {
+    background-color: #367c39;
+}
+
+
+@media (max-width: 600px) {
+    .container {
+        width: 95%;
+    }
+
+    .task-input {
+        flex-direction: column;
+        gap: 10px;
+
+    }
+
+    .task-input input,
+    .task-input select,
+    .task-input input[type="date"],
+    .task-input button{
+      width: 100%;
+      box-sizing: border-box;
+    }
+
+    .task-list li {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .task-list li .task-actions {
+        margin-top: 10px;
+    }
+
+    h1{
+      font-size: 1.5rem;
+    }
+}
